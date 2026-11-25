@@ -1,0 +1,23 @@
+lib/llm/src/preprocessor/structural_tag/v2.rs
+  s_f51652aa3ef6bf::t_03d5581498a5e8 61
+  s_f51652aa3ef6bf::t_1491e3f2107126 19-22,29-30,37-41
+  s_f51652aa3ef6bf::t_df82c8d22f427a 109
+  s_f51652aa3ef6bf::t_5f27e4d941d7f2 79-86,91
+  s_f51652aa3ef6bf::t_60511bd99c3d17 110-116,122-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8a015f9bdf538893a9e2e518853804f022c6814d",
+  "prompts": {},
+  "sessions": {
+    "s_f51652aa3ef6bf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3d626a9f-7951-466c-bc55-f401953e1a59",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <chungcgcg@gmail.com>"
+    }
+  }
+}
