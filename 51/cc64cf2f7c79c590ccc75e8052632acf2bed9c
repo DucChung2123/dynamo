@@ -1,0 +1,42 @@
+misa/build.sh
+  s_f51652aa3ef6bf::t_fe942362da32a5 104
+  s_f51652aa3ef6bf::t_c804e35a624b17 1-5,10-16,18-27,29-47,49-65,105,107-108
+  s_f51652aa3ef6bf::t_b8efe254cd4889 6-9
+  s_f51652aa3ef6bf::t_0608147c7ff667 17,28
+  s_f51652aa3ef6bf::t_54cf2851fdf8c0 48
+  s_f51652aa3ef6bf::t_5b08002433fac5 82-93
+  s_f51652aa3ef6bf::t_60a45c500cbc5f 73-81
+  s_f51652aa3ef6bf::t_81fe6def219c7f 94-99
+  s_f51652aa3ef6bf::t_316cfcd52b2ca4 100-103,106
+  s_f51652aa3ef6bf::t_18b44c252a5233 66-72
+misa/docker/frontend.Dockerfile
+  s_f51652aa3ef6bf::t_af77e99ca3a9f0 5-12
+  s_f51652aa3ef6bf::t_cf9f41944ff511 1-4,13-90
+MISA.md
+  s_f51652aa3ef6bf::t_1bfa2f4816c1ce 38
+  s_f51652aa3ef6bf::t_a1812aca426acc 210-212
+  s_f51652aa3ef6bf::t_85d8af1d0e99d0 205-209,213
+  s_f51652aa3ef6bf::t_a4992a7ebe9b81 122-147
+  s_f51652aa3ef6bf::t_260fdd030e1699 173-175
+  s_f51652aa3ef6bf::t_7f2f12ac160581 214
+  s_f51652aa3ef6bf::t_d4b0abdfbb0cf2 327-331
+  s_f51652aa3ef6bf::t_e3404a5789329e 166-172,178-182,185-196,199-200,203-204,215-221
+  s_f51652aa3ef6bf::t_92d79b55ccdbd6 51-52
+  s_f51652aa3ef6bf::t_5bb270c8021444 53-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "51cc64cf2f7c79c590ccc75e8052632acf2bed9c",
+  "prompts": {},
+  "sessions": {
+    "s_f51652aa3ef6bf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3d626a9f-7951-466c-bc55-f401953e1a59",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <chungcgcg@gmail.com>"
+    }
+  }
+}
