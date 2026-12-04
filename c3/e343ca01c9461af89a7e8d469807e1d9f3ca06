@@ -1,0 +1,21 @@
+lib/frontend/preprocessor/src/lib.rs
+  s_420ce7e691d6a4::t_4e6375d3338b7e 22,2115-2116,3059,3449,3887-3889
+lib/frontend/preprocessor/src/sampling_defaults.rs
+  s_420ce7e691d6a4::t_4e6375d3338b7e 1-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c3e343ca01c9461af89a7e8d469807e1d9f3ca06",
+  "prompts": {},
+  "sessions": {
+    "s_420ce7e691d6a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43d5d5aa-775e-470c-9856-ac43cf09c9f0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <chungcgcg@gmail.com>"
+    }
+  }
+}
