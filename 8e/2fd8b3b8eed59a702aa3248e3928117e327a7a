@@ -1,0 +1,31 @@
+MISA.md
+  s_6b86385f7663f1::t_a6a46a2102900e 54,57,224,226,228-237,239-241,244-245,292-310,320,337-339
+  s_6b86385f7663f1::t_f95db1dd5eb5a5 225,227,238,242-243,246
+  s_6b86385f7663f1::t_e93ceb9633d01a 247
+misa/BASE
+  s_6b86385f7663f1::t_b44f11afeccdae 1-4
+PATCHES.md
+  s_6b86385f7663f1::t_a6a46a2102900e 3,7,9-16,32-37,46
+  s_6b86385f7663f1::t_f95db1dd5eb5a5 5-6,8,17
+  s_6b86385f7663f1::t_73a6aaa21c8408 18,20,29
+misa/upstream-diff.sh
+  s_6b86385f7663f1::t_5cb341dfdbe414 1-21,23-56,58-62,67-73,75-87
+  s_6b86385f7663f1::t_9a970d3ab15c6a 63-66,74
+  s_6b86385f7663f1::t_725f1e5b47c531 22,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8e2fd8b3b8eed59a702aa3248e3928117e327a7a",
+  "prompts": {},
+  "sessions": {
+    "s_6b86385f7663f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "018a82a7-3440-424c-b80c-c28da08e92f8",
+        "model": "unknown"
+      },
+      "human_author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}
