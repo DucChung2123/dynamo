@@ -1,0 +1,31 @@
+misa/build.sh
+  s_420ce7e691d6a4::t_a095ae7ac75a86 1-108
+MISA.md
+  s_420ce7e691d6a4::t_a095ae7ac75a86 1-348
+lib/frontend/preprocessor/src/structural_tag.rs
+  s_420ce7e691d6a4::t_0eeb78ece549f0 2478
+  s_420ce7e691d6a4::t_99575a23323495 2523-2526,2529
+  s_420ce7e691d6a4::t_d62eab3dcdd4bf 2473,2501,2530,2532,2536
+PATCHES.md
+  s_420ce7e691d6a4::t_a095ae7ac75a86 1-19
+lib/frontend/preprocessor/src/structural_tag/v2.rs
+  s_420ce7e691d6a4::t_f35cc1b0fd6a8a 19-22,27-28,35-39,59,77-84,89,107-114,120-124
+misa/docker/frontend.Dockerfile
+  s_420ce7e691d6a4::t_a095ae7ac75a86 1-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a6f5e53786f89f5b35d25f8c60a61e6c8e70583",
+  "prompts": {},
+  "sessions": {
+    "s_420ce7e691d6a4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43d5d5aa-775e-470c-9856-ac43cf09c9f0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <chungcgcg@gmail.com>"
+    }
+  }
+}
