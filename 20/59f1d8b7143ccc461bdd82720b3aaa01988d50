@@ -1,0 +1,16 @@
+Cargo.lock
+  h_eaab93fd94a100 3864
+lib/bindings/python/Cargo.lock
+  h_eaab93fd94a100 3210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2059f1d8b7143ccc461bdd82720b3aaa01988d50",
+  "prompts": {},
+  "humans": {
+    "h_eaab93fd94a100": {
+      "author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}
