@@ -1,0 +1,335 @@
+vendor-patches/dynamo-parsers-v2/tests/dsml_separator.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-416
+vendor-patches/dynamo-parsers-v2/src/tool_calling/gemma4.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1645
+vendor-patches/dynamo-parsers-v2/src/tool_calling/qwen3_coder.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1345
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/required_weather_noparallel.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/structural_tag/wire.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-223
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_newline_enum.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/unified/guided_cursor.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1083
+vendor-patches/dynamo-parsers-v2/src/tool_calling/mod.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-39
+vendor-patches/dynamo-parsers-v2/tests/blank_tool_turn_vendor.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-111
+vendor-patches/dynamo-parsers-v2/tests/muse_spark_open.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-475
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/gemma4.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-194
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/json_weather_auto.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/unified/mistral.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1158
+vendor-patches/dynamo-parsers-v2/src/unified/deepseek_v41.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1132
+vendor-patches/dynamo-parsers-v2/tests/mistral_eof.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-59
+vendor-patches/dynamo-parsers-v2/tests/xml_schema_coercion.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-213
+lib/bindings/python/Cargo.toml
+  s_6b86385f7663f1::t_7303ab32778a76 188
+  s_6b86385f7663f1::t_cb37d09cddde07 187
+vendor-patches/dynamo-parsers-v2/src/unified/kimi_k2.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-719
+vendor-patches/dynamo-parsers-v2/src/tool_calling/arguments/schema/types.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-606
+vendor-patches/dynamo-parsers-v2/tests/native_prose_quotes.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-696
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/xml/mod.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-90
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/xml/glm47_parser.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1507
+vendor-patches/dynamo-parsers-v2/tests/check_structural_tag_xgrammar.py
+  s_6b86385f7663f1::t_7303ab32778a76 1-82
+vendor-patches/dynamo-parsers-v2/tests/vendor_parser_example.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-312
+vendor-patches/dynamo-parsers-v2/src/tool_calling/dsml.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1043
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/gemma4/mod.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-12
+vendor-patches/dynamo-parsers-v2/tests/harmony_continuation_allocations.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-185
+vendor-patches/dynamo-parsers-v2/src/unified/harmony.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-4632
+vendor-patches/dynamo-parsers-v2/src/tool_calling/minimax_m2.rs
+  s_6b86385f7663f1::t_cb37d09cddde07 28-29,31,171
+  s_6b86385f7663f1::t_7303ab32778a76 1-27,30,32-170,172-468
+vendor-patches/dynamo-parsers-v2/src/tool_calling/minimax_m3.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-584
+vendor-patches/dynamo-parsers-v2/src/unified/harmony/encoding.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-846
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/required_weather_two.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/tool_calling/debug.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-222
+vendor-patches/dynamo-parsers-v2/tests/effective_schema_types.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-458
+vendor-patches/dynamo-parsers-v2/src/unified/harmony/reader.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-497
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/harmony.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-142
+vendor-patches/dynamo-parsers-v2/src/unified/gemma4.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1119
+vendor-patches/dynamo-parsers-v2/CUSTOM_PARSERS.md
+  s_6b86385f7663f1::t_7303ab32778a76 1-136
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/required_rich_noparallel.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+lib/frontend/preprocessor/src/structural_tag.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1034-1035,1079-1135
+  s_6b86385f7663f1::t_61b86ea97e94b4 1136-1137
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/qwen3_coder.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-31
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_rich.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_optional_only.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/README.md
+  s_6b86385f7663f1::t_cb37d09cddde07 7,247,251,318,360
+  s_6b86385f7663f1::t_7303ab32778a76 1-6,8-246,248-250,252-317,319-359,361-389
+vendor-patches/dynamo-parsers-v2/src/unified/mod.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-9202
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/mod.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-45
+vendor-patches/dynamo-parsers-v2/src/unified/glm47.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-285
+vendor-patches/dynamo-parsers-v2/Cargo.toml
+  s_6b86385f7663f1::t_cb37d09cddde07 15,35-46,138-141
+  s_6b86385f7663f1::t_7303ab32778a76 1-14,16-34,47-137,142-206
+vendor-patches/dynamo-parsers-v2/src/tool_calling/kimi_progress.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-280
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/templated_tool_calls.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-535
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_nullable_defs.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/json_no_tools.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/kimi_k2_recovery_quotes.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-131
+vendor-patches/dynamo-parsers-v2/tests/kimi_native_progress.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-632
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_anyof_str_int.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/bin/record_dynamo_stream.rs
+  s_6b86385f7663f1::t_cb37d09cddde07 1-196
+vendor-patches/dynamo-parsers-v2/src/tool_calling/json_prefix.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-348
+vendor-patches/dynamo-parsers-v2/tests/gemma4_guided.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-590
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_weather_noparallel.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/structural_tag/context.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-117
+vendor-patches/dynamo-parsers-v2/src/tool_calling/arguments/schema.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1025
+vendor-patches/dynamo-parsers-v2/src/tool_calling/numeric_tests.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-422
+vendor-patches/dynamo-parsers-v2/src/unified/muse_spark.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-544
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_int_enum.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/vendor_registry.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-194
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_required_extra.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/kimi_structural_tag.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-457
+vendor-patches/dynamo-parsers-v2/tests/muse_spark_structural_tag.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-534
+vendor-patches/dynamo-parsers-v2/src/structural_tag/test_support.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-66
+vendor-patches/dynamo-parsers-v2/tests/deepseek_structural_tag.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-346
+vendor-patches/dynamo-parsers-v2/src/structural_tag/policy.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-188
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/chat_no_tools.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/json_weather_two_auto.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/structural_header_recovery.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-207
+vendor-patches/dynamo-parsers-v2/tests/response_prefill_progress.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-885
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_weather.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/tool_calling/muse_glimmer.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-2488
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/config.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-83,85-183
+  s_6b86385f7663f1::t_cb37d09cddde07 84
+vendor-patches/dynamo-parsers-v2/src/lib.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-76
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/named_weather_of_two.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/unified/muse_glimmer.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-2277
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_props_none_additional_false.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/glm47.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-204
+vendor-patches/dynamo-parsers-v2/src/structural_tag/mod.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-30
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/required_mixed_three.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/tool_calling/beam_py.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-725
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_loose_maxlength.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/mod.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-383
+vendor-patches/dynamo-parsers-v2/src/tool_calling/kimi_k3.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-72
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_string_only_props.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/json_triangle_auto.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/unified/blank_tool_turn.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-329
+vendor-patches/dynamo-parsers-v2/src/tool_calling/arguments.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-705
+vendor-patches/dynamo-parsers-v2/src/unified/kimi_k3.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-5568
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/README.index.json
+  s_6b86385f7663f1::t_7303ab32778a76 1-1117
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/gemma4/parser.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-523
+vendor-patches/dynamo-parsers-v2/tests/minimax_m3_unified.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1227
+vendor-patches/dynamo-parsers-v2/tests/quote_aware_parsing_disabled.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-435
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/response.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-50
+vendor-patches/dynamo-parsers-v2/src/tool_calling/beam_body.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1748
+vendor-patches/dynamo-parsers-v2/src/unified/beam.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-3232
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/json_object_no_tools.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/check_kimi_xgrammar.py
+  s_6b86385f7663f1::t_7303ab32778a76 1-24
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_sorted_same.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/muse_spark.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-508
+vendor-patches/dynamo-parsers-v2/CHANGELOG.md
+  s_6b86385f7663f1::t_7303ab32778a76 1-515
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_no_parameters.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/gemma4_native_recovery.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-929
+vendor-patches/dynamo-parsers-v2/src/bin/record_batch_via_stream.rs
+  s_6b86385f7663f1::t_cb37d09cddde07 1-229
+vendor-patches/dynamo-parsers-v2/tests/stamp_stream_token_ids_cli.rs
+  s_6b86385f7663f1::t_cb37d09cddde07 1-162
+vendor-patches/dynamo-parsers-v2/tests/quoted_name_possessives.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-433
+vendor-patches/dynamo-parsers-v2/src/tool_calling/muse_spark.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-62
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/beam.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1789
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_triangle.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/Cargo.toml.orig
+  s_6b86385f7663f1::t_7303ab32778a76 1-4,6-31
+  s_6b86385f7663f1::t_cb37d09cddde07 5
+vendor-patches/dynamo-parsers-v2/tests/nemotron_unified.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-320
+vendor-patches/dynamo-parsers-v2/src/tool_calling/registry.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-180
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/required_weather.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/none_with_tools.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/src/unified/hermes.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-408
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/minimax_m3.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-299
+vendor-patches/dynamo-parsers-v2/src/tool_calling/glm47.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-2136
+vendor-patches/dynamo-parsers-v2/src/tool_calling/harmony.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-274
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/kimi.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-201
+vendor-patches/dynamo-parsers-v2/src/unified/shared_input.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-247
+vendor-patches/dynamo-parsers-v2/src/tool_calling/kimi_k2.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1434
+vendor-patches/dynamo-parsers-v2/src/structural_tag/tests.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1121
+vendor-patches/dynamo-parsers-v2/src/tool_calling/scan.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-4576
+vendor-patches/dynamo-parsers-v2/src/unified/streaming_checkpoints.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1118
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/xml/parser.rs
+  s_6b86385f7663f1::t_cb37d09cddde07 132,151,313-315,317,333-335
+  s_6b86385f7663f1::t_7303ab32778a76 1-131,133-150,152-312,316,318-332,336-1735
+vendor-patches/dynamo-parsers-v2/src/bin/stamp_stream_token_ids.rs
+  s_6b86385f7663f1::t_cb37d09cddde07 1-416
+vendor-patches/dynamo-parsers-v2/UNIFIED_PORTING.md
+  s_6b86385f7663f1::t_7303ab32778a76 1-117
+vendor-patches/dynamo-parsers-v2/tests/minimax_m3_structural_tag.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-627
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_loose_additional.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/json_weather_noparallel.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_quote_param.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/support/quote_policy.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-25
+vendor-patches/dynamo-parsers-v2/src/unified/qwen3.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-3766
+vendor-patches/dynamo-parsers-v2/tests/preserve_special_tokens_parity.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-38
+Cargo.toml
+  s_6b86385f7663f1::t_cb37d09cddde07 317-318
+vendor-patches/dynamo-parsers-v2/src/tool_calling/traits.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-188
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/xml/minimax_m3_parser.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-2208
+vendor-patches/dynamo-parsers-v2/src/tool_calling/mistral.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-462
+vendor-patches/dynamo-parsers-v2/src/unified/minimax_m3.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-604
+vendor-patches/dynamo-parsers-v2/tests/blank_tool_turn.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-391
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_weather_two.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/hermes_unified.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-543
+vendor-patches/dynamo-parsers-v2/tests/structural_tag_xgrammar.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-1172
+vendor-patches/dynamo-parsers-v2/tests/check_minimax_m3_xgrammar.py
+  s_6b86385f7663f1::t_7303ab32778a76 1-68
+vendor-patches/dynamo-parsers-v2/src/tool_calling/v1core/xml/kimi_k2_parser.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-832
+vendor-patches/dynamo-parsers-v2/src/unified/deepseek_v4.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-250
+vendor-patches/dynamo-parsers-v2/src/structural_tag/builders/deepseek_dsml.rs
+  s_6b86385f7663f1::t_7303ab32778a76 1-351
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_formats.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/tests/data/structural_tags/beam/auto_pattern.json
+  s_6b86385f7663f1::t_7303ab32778a76 1
+vendor-patches/dynamo-parsers-v2/Cargo.lock
+  s_6b86385f7663f1::t_2bd9cd1e39c415 1-3416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8ef2a2ca675d3c71a4543334a694ee8274f5413e",
+  "prompts": {},
+  "sessions": {
+    "s_6b86385f7663f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "018a82a7-3440-424c-b80c-c28da08e92f8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}

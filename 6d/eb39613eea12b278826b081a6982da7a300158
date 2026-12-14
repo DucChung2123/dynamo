@@ -1,0 +1,34 @@
+MISA.md
+  s_6b86385f7663f1::t_5072f0440403cf 54,57,224-247,292-310,320,337-339
+PATCHES.md
+  s_6b86385f7663f1::t_1afc0d8937577d 3-28,31-36,45
+misa/BASE
+  s_6b86385f7663f1::t_021aa8eb790347 1-4
+misa/upstream-diff.sh
+  s_6b86385f7663f1::t_c172b850371e97 1-87
+Cargo.lock
+  h_eaab93fd94a100 3864
+lib/bindings/python/Cargo.lock
+  h_eaab93fd94a100 3210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6deb39613eea12b278826b081a6982da7a300158",
+  "prompts": {},
+  "humans": {
+    "h_eaab93fd94a100": {
+      "author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  },
+  "sessions": {
+    "s_6b86385f7663f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "018a82a7-3440-424c-b80c-c28da08e92f8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}
