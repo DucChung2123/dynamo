@@ -1,0 +1,22 @@
+PATCHES.md
+  s_6b86385f7663f1::t_32c64269a025d7 13,40-45
+  s_6b86385f7663f1::t_664b4e18400ea4 46
+MISA.md
+  s_6b86385f7663f1::t_32c64269a025d7 12-13,17-26,29,32-33,35,38,43-56,62,68,71,76-77,263-321,330,349,428-429,464,472-478
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "45df054a8f30d21be8679c893633a62e971e0205",
+  "prompts": {},
+  "sessions": {
+    "s_6b86385f7663f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "018a82a7-3440-424c-b80c-c28da08e92f8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}
