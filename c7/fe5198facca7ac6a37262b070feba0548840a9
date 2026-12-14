@@ -1,0 +1,21 @@
+misa/docker/frontend.Dockerfile
+  s_6b86385f7663f1::t_f763d6c7f96bb2 83-89
+PATCHES.md
+  s_6b86385f7663f1::t_f5a84ce5e26e73 3,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c7fe5198facca7ac6a37262b070feba0548840a9",
+  "prompts": {},
+  "sessions": {
+    "s_6b86385f7663f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "018a82a7-3440-424c-b80c-c28da08e92f8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}
