@@ -479,7 +479,7 @@ impl LLMEngine for SglangEngine {
         if request.stop_conditions.max_tokens.is_none() {
             request.stop_conditions.max_tokens = omitted_max_tokens_default(
                 state.combined_token_limit,
-                request.token_ids.len(),
+                omitted_max_tokens_prompt_len(&request),
                 request.stop_conditions.min_tokens,
             );
         }
@@ -864,6 +864,18 @@ fn generate_engine_info(engine: &EngineInfo) -> serde_json::Value {
     })
 }
 
+/// `token_ids` keeps one placeholder per image, while SGLang counts the
+/// expanded image tokens; the frontend sends that expanded length when it can
+/// measure it.
+fn omitted_max_tokens_prompt_len(request: &PreprocessedRequest) -> usize {
+    request
+        .mm_routing_info
+        .as_ref()
+        .map(|info| info.expanded_prompt_len)
+        .filter(|len| *len > 0)
+        .unwrap_or(request.token_ids.len())
+}
+
 /// The node's one worker registration: the start listener's identity and
 /// limits, the least KV capacity of any listener, and DP ranks
 /// `[start_rank, start_rank + size)`.
@@ -958,9 +970,10 @@ mod tests {
 
     use super::{
         BootstrapHostFallback, DisaggregationMode, DiscoveredKvEventSource, EngineConfig,
-        EngineInfo, SglangEngine, SglangEngineOptions, WORKER_GROUP_KEY, combined_token_limit,
-        discovery_bootstrap_port, lacks_draft_reserve, omitted_max_tokens_default,
-        resolve_bootstrap_host, resolve_bootstrap_host_with_local, sglang_eagle_enabled,
+        EngineInfo, PreprocessedRequest, SglangEngine, SglangEngineOptions, WORKER_GROUP_KEY,
+        combined_token_limit, discovery_bootstrap_port, lacks_draft_reserve,
+        omitted_max_tokens_default, omitted_max_tokens_prompt_len, resolve_bootstrap_host,
+        resolve_bootstrap_host_with_local, sglang_eagle_enabled,
     };
     use crate::discovery;
     use crate::node::node_of;
@@ -1681,6 +1694,35 @@ mod tests {
         assert_eq!(omitted_max_tokens_default(Some(8), 3, Some(6)), None);
         assert_eq!(omitted_max_tokens_default(Some(3), 3, None), None);
         assert_eq!(omitted_max_tokens_default(None, 3, None), None);
+    }
+
+    #[test]
+    fn omitted_max_tokens_counts_expanded_image_tokens() {
+        use dynamo_backend_common::{OutputOptions, SamplingOptions, StopConditions};
+        use dynamo_frontend_protocols::worker::preprocessor::MmRoutingInfo;
+
+        let request = |info: Option<MmRoutingInfo>| {
+            PreprocessedRequest::builder()
+                .model("model".to_string())
+                .token_ids(vec![1; 17])
+                .sampling_options(SamplingOptions::default())
+                .output_options(OutputOptions::default())
+                .stop_conditions(StopConditions::default())
+                .mm_routing_info(info)
+                .build()
+                .unwrap()
+        };
+        let info = |expanded_prompt_len| MmRoutingInfo {
+            routing_token_ids: vec![],
+            block_mm_infos: vec![],
+            expanded_prompt_len,
+        };
+        assert_eq!(
+            omitted_max_tokens_prompt_len(&request(Some(info(288)))),
+            288
+        );
+        assert_eq!(omitted_max_tokens_prompt_len(&request(Some(info(0)))), 17);
+        assert_eq!(omitted_max_tokens_prompt_len(&request(None)), 17);
     }
 
     #[test]
