@@ -1,0 +1,28 @@
+lib/backends/sglang/src/discovery.rs
+  s_6b86385f7663f1::t_52a91bce73e1ad 460-486
+  s_6b86385f7663f1::t_470dd392c2fc0e 162-240
+lib/backends/sglang/src/engine.rs
+  s_6b86385f7663f1::t_c95abe9b20ef97 904-905
+  s_6b86385f7663f1::t_1991e6f09e31a0 808-828
+  s_6b86385f7663f1::t_0d8f59cdba6dc7 1723,1727
+  s_6b86385f7663f1::t_ba63d1cdfa029b 1721-1722,1724-1726,1728-1768
+  s_6b86385f7663f1::t_a258569d96de77 1720
+PATCHES.md
+  s_6b86385f7663f1::t_2c4bcc63305677 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3292a3620c3d71547e8ff21bbc3b2b21249c5db3",
+  "prompts": {},
+  "sessions": {
+    "s_6b86385f7663f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "018a82a7-3440-424c-b80c-c28da08e92f8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}
