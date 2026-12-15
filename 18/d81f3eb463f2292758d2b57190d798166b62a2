@@ -1,0 +1,25 @@
+lib/backends/sglang/src/engine.rs
+  s_6b86385f7663f1::t_1b12a87221a2a2 1649-1668,1673-1676
+  s_6b86385f7663f1::t_0089d5c07c86cd 477
+  s_6b86385f7663f1::t_48f4a04b676993 843-854
+  s_6b86385f7663f1::t_b3148d51f94941 949-952,1669-1672
+  s_6b86385f7663f1::t_26fc48b9084580 1648
+PATCHES.md
+  s_6b86385f7663f1::t_3de85592f31bbf 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "18d81f3eb463f2292758d2b57190d798166b62a2",
+  "prompts": {},
+  "sessions": {
+    "s_6b86385f7663f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "018a82a7-3440-424c-b80c-c28da08e92f8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}
