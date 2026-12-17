@@ -1,0 +1,27 @@
+lib/backends/sglang/src/protocol.rs
+  s_6b86385f7663f1::t_5f1ca985bdd3f4 128
+  s_6b86385f7663f1::t_2010d9f477aae0 71-74
+lib/backends/sglang/src/engine.rs
+  s_6b86385f7663f1::t_29a52012d51c90 1112
+  s_6b86385f7663f1::t_8fad298e45658e 1836
+  s_6b86385f7663f1::t_c713eb239f4524 595
+lib/backends/sglang/src/protocol/request_tests.rs
+  s_6b86385f7663f1::t_be1deaa50ddb83 166-186
+  s_6b86385f7663f1::t_0cc5cdc77661a6 353-354,786-789
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7632b751d742126bd1852d5cb40eed3c3be9c59f",
+  "prompts": {},
+  "sessions": {
+    "s_6b86385f7663f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "018a82a7-3440-424c-b80c-c28da08e92f8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hdchung <99418125+DucChung2123@users.noreply.github.com>"
+    }
+  }
+}
